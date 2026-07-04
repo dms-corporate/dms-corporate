@@ -30,7 +30,8 @@
 <header class="site">
   <nav class="nav">
     <a href="index.html" class="logo">DMS <small>Limited</small></a>
-    <div class="nav__links">
+    <button class="nav__toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+    <div class="nav__links" id="navLinks">
       <a href="index.html">Home</a>
       <a href="leadership.html">Leadership</a>
       <a href="services.html">Services</a>
@@ -53,21 +54,44 @@
 <section class="section--alt">
   <div class="wrap">
     <div class="section__head">
-      <p class="eyebrow">Share Price</p>
-      <h2>DMS Share Price Performance (Entirely Fictional)</h2>
+      <p class="eyebrow">Reserve Growth</p>
+      <h2>Gate Standard Reserve Growth (Entirely Real)</h2>
     </div>
     <div class="chart-box">
-      <svg viewBox="0 0 600 220" preserveAspectRatio="none">
+      <svg viewBox="0 0 600 220" preserveAspectRatio="none" role="img" aria-label="Step chart of cumulative gates delivered under the Gate Standard: four settled between 2022 and 2025, a fifth pending with disputed valuation in 2026">
         <line x1="0" y1="20" x2="600" y2="20" stroke="#d9d3c4" stroke-width="1"/>
-        <line x1="0" y1="70" x2="600" y2="70" stroke="#d9d3c4" stroke-width="1"/>
-        <line x1="0" y1="120" x2="600" y2="120" stroke="#d9d3c4" stroke-width="1"/>
-        <line x1="0" y1="170" x2="600" y2="170" stroke="#d9d3c4" stroke-width="1"/>
+        <line x1="0" y1="56" x2="600" y2="56" stroke="#d9d3c4" stroke-width="1"/>
+        <line x1="0" y1="92" x2="600" y2="92" stroke="#d9d3c4" stroke-width="1"/>
+        <line x1="0" y1="128" x2="600" y2="128" stroke="#d9d3c4" stroke-width="1"/>
+        <line x1="0" y1="164" x2="600" y2="164" stroke="#d9d3c4" stroke-width="1"/>
+        <line x1="0" y1="200" x2="600" y2="200" stroke="#d9d3c4" stroke-width="2"/>
+
+        <polyline fill="rgba(201,162,39,0.10)" stroke="none"
+          points="0,200 90,200 90,164 220,164 220,128 340,128 340,92 460,92 460,56 580,56 580,220 0,220" />
         <polyline fill="none" stroke="#c9a227" stroke-width="3"
-          points="0,180 40,175 80,160 120,165 160,140 200,150 240,110 280,120 320,90 360,100 400,60 440,75 480,45 520,55 560,20 600,30" />
-        <polyline fill="rgba(201,162,39,0.12)" stroke="none"
-          points="0,180 40,175 80,160 120,165 160,140 200,150 240,110 280,120 320,90 360,100 400,60 440,75 480,45 520,55 560,20 600,30 600,220 0,220" />
+          points="0,200 90,200 90,164 220,164 220,128 340,128 340,92 460,92 460,56 580,56" />
+        <polyline fill="none" stroke="#b23b3b" stroke-width="3" stroke-dasharray="6,5"
+          points="580,56 595,20" />
+
+        <circle cx="90" cy="164" r="4" fill="#c9a227"/>
+        <circle cx="220" cy="128" r="4" fill="#c9a227"/>
+        <circle cx="340" cy="92" r="4" fill="#c9a227"/>
+        <circle cx="460" cy="56" r="4" fill="#c9a227"/>
+        <circle cx="595" cy="20" r="4" fill="#fff" stroke="#b23b3b" stroke-width="2"/>
+
+        <text x="90" y="152" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#0b1f3a">G1</text>
+        <text x="220" y="116" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#0b1f3a">G2</text>
+        <text x="340" y="80" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#0b1f3a">G3</text>
+        <text x="460" y="44" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#0b1f3a">G4</text>
+        <text x="555" y="15" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#b23b3b">G5*</text>
+
+        <text x="45" y="216" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#5c6470">2022</text>
+        <text x="155" y="216" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#5c6470">2023</text>
+        <text x="280" y="216" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#5c6470">2024</text>
+        <text x="400" y="216" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#5c6470">2025</text>
+        <text x="530" y="216" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#5c6470">2026</text>
       </svg>
-      <p class="center" style="color:var(--muted); font-size:13px; margin-top:14px;">Fig. 1 &mdash; DMS share price correlates closely with proximity to next Denia trip. Past performance is not indicative of future hangovers.</p>
+      <p class="center" style="color:var(--muted); font-size:13px; margin-top:14px;">Fig. 1 &mdash; Cumulative Gate Standard reserve, 2022&ndash;present. *Gate 5 reflects an unsettled wager and is not recognised as delivered pending Engineering sign-off.</p>
     </div>
   </div>
 </section>
@@ -147,7 +171,8 @@
       <h2>The Gate Standard</h2>
       <p style="max-width:640px; margin:0 auto;">Since 2022, DMS Limited has operated a de facto gold standard backed not by gold but by garden gates, fabricated and delivered by the Chief Engineering &amp; Delivery Officer to the Chief Site &amp; Land Officer in settlement of outstanding wagers. Analysts consider it the only DMS asset class with demonstrable physical existence.</p>
     </div>
-    <table class="data" style="max-width:720px; margin:24px auto 0;">
+    <div class="table-scroll" style="max-width:720px; margin:24px auto 0;">
+    <table class="data">
       <thead>
         <tr><th>Unit</th><th>Recipient</th><th>Warranty Term</th><th>Status</th></tr>
       </thead>
@@ -159,6 +184,7 @@
         <tr><td>Gate No. 5</td><td>J. Litchfield</td><td>"Double gates or no gates" &mdash; J. Badger</td><td class="badge-open">In Negotiation</td></tr>
       </tbody>
     </table>
+    </div>
     <p class="center" style="color:var(--muted); font-size:13px; margin-top:14px;">Fig. 3 &mdash; The Board considers the Gate Standard fully backed. Auditors have not been permitted to inspect the gates in person.</p>
   </div>
 </section>
