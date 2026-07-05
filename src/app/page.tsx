@@ -45,9 +45,7 @@ export default function HomePage() {
         className="relative min-h-[100svh] flex items-center overflow-hidden"
         style={{
           background:
-            "linear-gradient(-45deg, #060f1d, #0b1f3a, #0d2a50, #060f1d)",
-          backgroundSize: "400% 400%",
-          animation: "gradient-shift 18s ease infinite",
+            "linear-gradient(135deg, #060f1d 0%, #0b1f3a 40%, #0d2a50 70%, #060f1d 100%)",
         }}
       >
         {/* Grid overlay */}
@@ -60,14 +58,14 @@ export default function HomePage() {
 
         {/* Floating orbs */}
         <div
-          className="absolute -top-24 -right-32 w-[600px] h-[600px] orb orb-float pointer-events-none"
+          className="absolute -top-24 -right-32 w-[600px] h-[600px] orb pointer-events-none"
           style={{
             background:
               "radial-gradient(circle, rgba(201,162,39,0.18) 0%, transparent 70%)",
           }}
         />
         <div
-          className="absolute bottom-0 -left-40 w-[500px] h-[500px] orb orb-float-slow pointer-events-none"
+          className="absolute bottom-0 -left-40 w-[500px] h-[500px] orb pointer-events-none"
           style={{
             background:
               "radial-gradient(circle, rgba(22,48,90,0.7) 0%, rgba(13,42,80,0.4) 50%, transparent 70%)",

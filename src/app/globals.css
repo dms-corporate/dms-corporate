@@ -94,7 +94,6 @@
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
-  animation: shimmer 5s linear infinite;
 }
 
 /* ── Glassmorphism nav ── */
@@ -167,7 +166,7 @@
 /* ── Stat glow ── */
 
 .stat-glow {
-  animation: glow-pulse 3s ease-in-out infinite;
+  text-shadow: 0 0 28px rgba(201,162,39,0.55), 0 0 70px rgba(201,162,39,0.22);
 }
 
 /* ── Floating orb ── */
@@ -176,9 +175,9 @@
   border-radius: 50%;
   filter: blur(70px);
   pointer-events: none;
+  will-change: transform;
+  contain: paint;
 }
-.orb-float      { animation: float 9s ease-in-out infinite; }
-.orb-float-slow { animation: float-slow 13s ease-in-out infinite; }
 
 /* ── Noise texture overlay ── */
 

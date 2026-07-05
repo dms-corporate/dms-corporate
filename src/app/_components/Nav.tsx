@@ -28,7 +28,7 @@ export default function Nav() {
 
   return (
     <header
-      className={`sticky top-0 z-50 transition-all duration-500 ${
+      className={`sticky top-0 z-50 transition-[background-color,border-color,box-shadow,backdrop-filter] duration-500 ${
         scrolled ? "nav-glass" : "bg-navy-deep/90 border-b border-white/5"
       }`}
     >
