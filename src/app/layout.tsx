@@ -4,6 +4,7 @@ import "./globals.css";
 import Nav from "./_components/Nav";
 import Ticker from "./_components/Ticker";
 import Footer from "./_components/Footer";
+import LinnyChat from "./_components/LinnyChat";
 
 const playfair = Playfair_Display({
   variable: "--font-playfair",
@@ -38,6 +39,7 @@ export default function RootLayout({
         <Nav />
         <main className="flex-1">{children}</main>
         <Footer />
+        <LinnyChat />
       </body>
     </html>
   );
