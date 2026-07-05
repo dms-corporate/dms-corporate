@@ -28,7 +28,9 @@ function renderItem(item: string) {
   if (item === "DMS_STOCK") {
     return (
       <>
-        DMS <span className="text-gold-light">▲ 420.69</span> (+6.9%)
+        <span className="text-gold/80 font-semibold">DMS</span>{" "}
+        <span className="text-gold-light">▲ 420.69</span>{" "}
+        <span className="text-white/30">(+6.9%)</span>
       </>
     );
   }
@@ -38,13 +40,17 @@ function renderItem(item: string) {
 export default function Ticker() {
   const doubled = [...ITEMS, ...ITEMS];
   return (
-    <div className="bg-navy overflow-hidden border-b border-navy-light/60 py-2">
+    <div
+      className="ticker-wrap bg-navy-deep overflow-hidden border-b border-white/6 py-2"
+      style={{ background: "#060f1d" }}
+    >
       <div
-        className="flex whitespace-nowrap font-mono text-xs text-white/70 uppercase tracking-widest"
-        style={{ animation: "ticker-scroll 280s linear infinite" }}
+        className="flex whitespace-nowrap font-mono text-[11px] text-white/40 uppercase tracking-widest"
+        style={{ animation: "ticker-scroll 200s linear infinite" }}
       >
         {doubled.map((item, i) => (
-          <span key={i} className="mx-8 flex-shrink-0">
+          <span key={i} className="mx-10 flex-shrink-0 flex items-center gap-1">
+            <span className="text-gold/30 mr-1 select-none">◆</span>
             {renderItem(item)}
           </span>
         ))}

@@ -44,26 +44,51 @@ function pick<T>(arr: T[]): T {
 }
 
 export default function BuzzwordEngine() {
-  const [output, setOutput] = useState(
-    "Click below to unlock shareholder value."
-  );
+  const [output, setOutput] = useState("Click below to unlock shareholder value.");
+  const [key, setKey] = useState(0);
+
+  function generate() {
+    setOutput(`${pick(SUBJECTS)} our ${pick(MIDDLES)} ${pick(OBJECTS)}.`);
+    setKey((k) => k + 1);
+  }
 
   return (
-    <div className="bg-navy rounded-2xl p-10 text-center border border-gold/20 max-w-2xl mx-auto">
-      <p className="text-[10px] font-semibold uppercase tracking-widest text-gold mb-6">
-        DMS Buzzword Engine™
-      </p>
-      <p className="text-white text-xl font-serif leading-snug mb-8 min-h-14 flex items-center justify-center">
-        {output}
-      </p>
-      <button
-        onClick={() =>
-          setOutput(`${pick(SUBJECTS)} our ${pick(MIDDLES)} ${pick(OBJECTS)}.`)
-        }
-        className="inline-flex items-center px-8 py-3 bg-gold text-navy font-semibold rounded hover:bg-gold-light transition-colors cursor-pointer"
-      >
-        Generate Synergy
-      </button>
+    <div
+      className="relative rounded-2xl p-10 lg:p-14 text-center overflow-hidden max-w-3xl mx-auto"
+      style={{ background: "rgba(255,255,255,0.03)", border: "1px solid rgba(255,255,255,0.08)" }}
+    >
+      {/* Corner glow */}
+      <div
+        className="absolute -top-20 -right-20 w-60 h-60 orb pointer-events-none"
+        style={{ background: "radial-gradient(circle, rgba(201,162,39,0.12) 0%, transparent 70%)" }}
+      />
+      <div
+        className="absolute -bottom-20 -left-20 w-60 h-60 orb pointer-events-none"
+        style={{ background: "radial-gradient(circle, rgba(201,162,39,0.08) 0%, transparent 70%)" }}
+      />
+
+      <div className="relative z-10">
+        <p className="text-[10px] font-semibold uppercase tracking-widest text-gold mb-8">
+          DMS Buzzword Engine™
+        </p>
+
+        <div className="min-h-20 flex items-center justify-center mb-10">
+          <p
+            key={key}
+            className="text-white text-2xl lg:text-3xl font-serif leading-snug buzzword-reveal"
+          >
+            {output}
+          </p>
+        </div>
+
+        <button
+          onClick={generate}
+          className="btn-gradient btn-shine inline-flex items-center gap-2 px-10 py-4 text-navy font-semibold rounded-xl text-sm cursor-pointer"
+        >
+          <span className="text-base">⚡</span>
+          Generate Synergy
+        </button>
+      </div>
     </div>
   );
 }

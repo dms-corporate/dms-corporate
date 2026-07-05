@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 
@@ -16,30 +16,41 @@ const LINKS = [
 
 export default function Nav() {
   const [open, setOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
   const pathname = usePathname();
 
+  useEffect(() => {
+    const handler = () => setScrolled(window.scrollY > 24);
+    window.addEventListener("scroll", handler, { passive: true });
+    handler();
+    return () => window.removeEventListener("scroll", handler);
+  }, []);
+
   return (
-    <header className="bg-navy border-b border-navy-light/60 sticky top-0 z-50">
+    <header
+      className={`sticky top-0 z-50 transition-all duration-500 ${
+        scrolled ? "nav-glass" : "bg-navy-deep/90 border-b border-white/5"
+      }`}
+    >
       <nav className="max-w-7xl mx-auto px-6 flex items-center justify-between h-16">
-        <Link
-          href="/"
-          className="font-serif font-bold text-xl text-white tracking-tight leading-none"
-        >
-          DMS{" "}
-          <span className="text-gold text-sm font-sans font-semibold">
+        <Link href="/" className="flex items-baseline gap-1.5 group">
+          <span className="font-serif font-bold text-xl text-white tracking-tight leading-none transition-opacity duration-200 group-hover:opacity-80">
+            DMS
+          </span>
+          <span className="text-gold text-sm font-sans font-semibold tracking-wide">
             Limited
           </span>
         </Link>
 
-        <div className="hidden md:flex items-center gap-8">
+        <div className="hidden md:flex items-center gap-7">
           {LINKS.map(({ href, label }) => (
             <Link
               key={href}
               href={href}
-              className={`text-sm font-medium transition-colors ${
+              className={`relative text-sm font-medium transition-colors duration-200 nav-link-underline ${
                 pathname === href
-                  ? "text-gold"
-                  : "text-white/60 hover:text-white"
+                  ? "text-gold active"
+                  : "text-white/55 hover:text-white"
               }`}
             >
               {label}
@@ -65,14 +76,18 @@ export default function Nav() {
         </button>
       </nav>
 
-      {open && (
-        <div className="md:hidden bg-navy-light border-t border-navy-light/60 px-6 py-2">
+      <div
+        className={`md:hidden overflow-hidden transition-all duration-300 ease-in-out ${
+          open ? "max-h-96 opacity-100" : "max-h-0 opacity-0"
+        }`}
+      >
+        <div className="bg-navy-deep/95 backdrop-blur-lg border-t border-white/8 px-6 py-2">
           {LINKS.map(({ href, label }) => (
             <Link
               key={href}
               href={href}
-              className={`block py-3 text-sm font-medium border-b border-white/5 last:border-0 ${
-                pathname === href ? "text-gold" : "text-white/60"
+              className={`block py-3 text-sm font-medium border-b border-white/5 last:border-0 transition-colors duration-200 ${
+                pathname === href ? "text-gold" : "text-white/55 hover:text-white"
               }`}
               onClick={() => setOpen(false)}
             >
@@ -80,7 +95,7 @@ export default function Nav() {
             </Link>
           ))}
         </div>
-      )}
+      </div>
     </header>
   );
 }
