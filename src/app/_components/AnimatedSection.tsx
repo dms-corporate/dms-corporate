@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, type ElementType } from "react";
 
 type Props = {
   children: React.ReactNode;
@@ -21,8 +21,9 @@ export default function AnimatedSection({
   children,
   className = "",
   delay = 0,
-  tag: Tag = "div",
+  tag = "div",
 }: Props) {
+  const Tag = tag as ElementType;
   const ref = useRef<HTMLElement>(null);
 
   useEffect(() => {
@@ -45,7 +46,7 @@ export default function AnimatedSection({
 
   return (
     <Tag
-      ref={ref as React.RefObject<HTMLDivElement & HTMLElement>}
+      ref={ref}
       className={`reveal ${DELAY_CLASS[delay]} ${className}`}
     >
       {children}
