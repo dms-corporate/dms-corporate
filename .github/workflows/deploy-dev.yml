@@ -1,0 +1,98 @@
+name: DEVELOPMENT Deploy to Vercel
+
+on:
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: development
+    env:
+      # Global secrets
+      NPM_GITHUB_TOKEN: ${{ secrets.NPM_GITHUB_TOKEN }}
+      VERCEL_TOKEN: ${{ secrets.VERCEL_DEPLOY_TOKEN }}
+      GIT_AUTHOR_NAME: ${{ secrets.GIT_AUTHOR_NAME }}
+      GIT_AUTHOR_EMAIL: ${{ secrets.GIT_AUTHOR_EMAIL }}
+      
+      # Environment secrets
+      GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+      NEXTAUTH_SECRET: ${{ secrets.NEXTAUTH_SECRET }}
+      SANITY_VIEWER_TOKEN: ${{ secrets.SANITY_VIEWER_TOKEN }}
+      DATABASE_URL: ${{ secrets.DATABASE_URL }}
+      EMAIL_FROM: ${{ secrets.EMAIL_FROM }}
+      EMAIL_SERVER_PASSWORD: ${{ secrets.EMAIL_SERVER_PASSWORD }}
+      EMAIL_SERVER_USER: ${{ secrets.EMAIL_SERVER_USER }}
+      UPSTASH_REDIS_REST_TOKEN: ${{ secrets.UPSTASH_REDIS_REST_TOKEN }}
+      UPSTASH_REDIS_REST_URL: ${{ secrets.UPSTASH_REDIS_REST_URL }}
+      
+      # Environment Variables
+      GOOGLE_CLIENT_ID: ${{ vars.GOOGLE_CLIENT_ID }}
+      NEXT_PUBLIC_BASE_URL: ${{ vars.NEXT_PUBLIC_BASE_URL }}
+      NEXT_PUBLIC_SANITY_DATASET: ${{ vars.NEXT_PUBLIC_SANITY_DEVELOPMENT_DATASET }}
+      NEXT_PUBLIC_SANITY_PROJECT_ID: ${{ vars.NEXT_PUBLIC_SANITY_PROJECT_ID }}
+      NEXT_PUBLIC_SANITY_STUDIO_URL: ${{ vars.NEXT_PUBLIC_SANITY_STUDIO_URL }}
+      NEXTAUTH_URL: ${{ vars.NEXTAUTH_URL }}
+      NODE_ENV: ${{ vars.NODE_ENV }}
+      EMAIL_SERVER_HOST: ${{ vars.EMAIL_SERVER_HOST }}
+      EMAIL_SERVER_PORT: ${{ vars.EMAIL_SERVER_PORT }}
+      NEXT_PUBLIC_META_DESCRIPTION: ${{ vars.NEXT_PUBLIC_META_DESCRIPTION }}
+      NEXT_PUBLIC_META_TITLE: ${{ vars.NEXT_PUBLIC_META_TITLE }}
+
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v3
+        with:
+          node-version: 20
+        
+      - name: Install dependencies
+        run: npm install
+
+      - name: Install Vercel CLI
+        run: npm install -g vercel
+      
+      - name: Amend last commit with dynamic author
+        run: |
+          git config user.name "$GIT_AUTHOR_NAME"
+          git config user.email "$GIT_AUTHOR_EMAIL"
+          git commit --amend --author="$GIT_AUTHOR_NAME <$GIT_AUTHOR_EMAIL>" --no-edit
+          
+      - name: Pull Vercel project settings
+        run: vercel pull --yes --environment=preview --token $VERCEL_TOKEN
+        
+      - name: Generate Prisma client
+        run: npx prisma generate --schema=prisma/schema.prisma
+
+      - name: Run production migrations
+        run: npx prisma migrate deploy --schema=prisma/schema.prisma
+        
+      - name: Local build
+        run: vercel build --token $VERCEL_TOKEN
+
+      - name: Deploy prebuilt output
+        run: |
+          vercel deploy --prebuilt --yes --token $VERCEL_TOKEN \
+          -e GOOGLE_CLIENT_SECRET="${{ secrets.GOOGLE_CLIENT_SECRET }}" \
+          -e NEXTAUTH_SECRET="${{ secrets.NEXTAUTH_SECRET }}" \
+          -e SANITY_VIEWER_TOKEN="${{ secrets.SANITY_VIEWER_TOKEN }}" \
+          -e DATABASE_URL="${{ secrets.DATABASE_URL }}" \
+          -e EMAIL_FROM="${{ secrets.EMAIL_FROM }}" \
+          -e EMAIL_SERVER_PASSWORD="${{ secrets.EMAIL_SERVER_PASSWORD }}" \
+          -e EMAIL_SERVER_USER="${{ secrets.EMAIL_SERVER_USER }}" \
+          -e UPSTASH_REDIS_REST_TOKEN="${{ secrets.UPSTASH_REDIS_REST_TOKEN }}" \
+          -e UPSTASH_REDIS_REST_URL="${{ secrets.UPSTASH_REDIS_REST_URL }}" \
+          -e GOOGLE_CLIENT_ID="${{ vars.GOOGLE_CLIENT_ID }}" \
+          -e NEXT_PUBLIC_BASE_URL="${{ vars.NEXT_PUBLIC_BASE_URL }}" \
+          -e NEXT_PUBLIC_SANITY_DATASET="${{ vars.NEXT_PUBLIC_SANITY_DEVELOPMENT_DATASET }}" \
+          -e NEXT_PUBLIC_SANITY_PROJECT_ID="${{ vars.NEXT_PUBLIC_SANITY_PROJECT_ID }}" \
+          -e NEXT_PUBLIC_SANITY_STUDIO_URL="${{ vars.NEXT_PUBLIC_SANITY_STUDIO_URL }}" \
+          -e NEXTAUTH_URL="${{ vars.NEXTAUTH_URL }}" \
+          -e NODE_ENV="${{ vars.NODE_ENV }}" \
+          -e EMAIL_SERVER_HOST="${{ vars.EMAIL_SERVER_HOST }}" \
+          -e EMAIL_SERVER_PORT="${{ vars.EMAIL_SERVER_PORT }}" \
+          -e NEXT_PUBLIC_META_DESCRIPTION="${{ vars.NEXT_PUBLIC_META_DESCRIPTION }}" \
+          -e NEXT_PUBLIC_META_TITLE="${{ vars.NEXT_PUBLIC_META_TITLE }}"

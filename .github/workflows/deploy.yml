@@ -1,37 +1,64 @@
-name: Deploy to GitHub Pages
+name: Deploy to Vercel
 
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
-
-permissions:
-  contents: read
-  pages: write
-  id-token: write
-
-concurrency:
-  group: pages
-  cancel-in-progress: true
+    inputs:
+      branch:
+        description: 'Branch to deploy'
+        default: 'master'
+        required: true
 
 jobs:
   deploy:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+    environment: production
+    env:
+      # Global secrets
+      VERCEL_TOKEN: ${{ secrets.VERCEL_DEPLOY_TOKEN }}
+      GIT_AUTHOR_NAME: ${{ secrets.GIT_AUTHOR_NAME }}
+      GIT_AUTHOR_EMAIL: ${{ secrets.GIT_AUTHOR_EMAIL }}
+      
+      # Environment secrets
+      # NEXTAUTH_SECRET: ${{ secrets.NEXTAUTH_SECRET }}
+      
+      # Environment Variables
+      # NEXT_PUBLIC_BASE_URL: ${{ vars.NEXT_PUBLIC_BASE_URL }}
+
+
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-
-      - name: Setup Pages
-        uses: actions/configure-pages@v5
-
-      - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
+      - uses: actions/checkout@v4
         with:
-          path: .
+          persist-credentials: false
 
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
+      - name: Setup Node.js
+        uses: actions/setup-node@v3
+        with:
+          node-version: 20
+        
+      - name: Install dependencies
+        run: npm install
+
+      - name: Install Vercel CLI
+        run: npm install -g vercel
+      
+      - name: Amend last commit with dynamic author
+        run: |
+          git config user.name "$GIT_AUTHOR_NAME"
+          git config user.email "$GIT_AUTHOR_EMAIL"
+          git commit --amend --author="$GIT_AUTHOR_NAME <$GIT_AUTHOR_EMAIL>" --no-edit
+          
+      - name: Pull Vercel project settings
+        run: vercel pull --yes --environment=production --token $VERCEL_TOKEN    
+        
+      # - name: Generate Prisma client
+        # run: npx prisma generate --schema=prisma/schema.prisma
+
+      # - name: Run production migrations
+        # run: npx prisma migrate deploy --schema=prisma/schema.prisma
+        
+      - name: Local build
+        run: vercel build --prod --token $VERCEL_TOKEN
+
+      - name: Deploy prebuilt output
+        run: |
+          vercel deploy --prebuilt --prod --yes --token $VERCEL_TOKEN \

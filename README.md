@@ -1,75 +1,36 @@
-# DMS Limited
+This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-The official (unregistered) corporate website of **DMS Limited** — a diversified
-professional services group operating across Legal, Site & Land Survey,
-Engineering, and Design, with a flagship Mental Spa retreat division based in
-Denia, Spain. Five founding partners. Zero external hires. Zero revenue.
+## Getting Started
 
-This is a static, no-build website: plain HTML, CSS, and a sprinkle of JS. No
-framework, no package manager, no compile step. Open a file, it's the site.
+First, run the development server:
 
-## Structure
-
-```
-.
-├── index.html                 Homepage — mission statement, divisions, stats
-├── leadership.html             Executive Leadership Team bios
-├── services.html                Service lines (Legal, Survey, Engineering, Design, Mental Spa)
-├── investor-relations.html      Share price chart, earnings call, risk factors, dividend policy
-├── press.html                  Press releases / newsroom
-├── careers.html                 "Not hiring" job listings + culture & benefits
-├── contact.html                  Registered office + WhatsApp-as-comms-channel
-├── css/style.css                 Shared styling (navy/gold corporate theme)
-├── js/main.js                    Buzzword generator + shared interactivity
-└── images/                       Static assets (currently empty)
+```bash
+npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+# or
+bun dev
 ```
 
-Every page is self-contained HTML with its own `<head>`, ticker banner, nav,
-and footer — there's no templating layer, so shared elements (nav links,
-ticker items, footer) are duplicated across files. When editing something
-site-wide (e.g. a new ticker item), update it in all seven `.html` files.
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-## Running locally
+You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-No build step. Either:
+This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
-- Open any `.html` file directly in a browser, or
-- Serve the folder so relative paths behave identically to production:
-  ```bash
-  npx serve .
-  # or
-  python -m http.server 8000
-  ```
+## Learn More
 
-## Editing content
+To learn more about Next.js, take a look at the following resources:
 
-- **Ticker banner** — each page has a `.ticker__track` with duplicated
-  `<span>` items (duplicated once for the seamless CSS marquee loop). Add new
-  lines to *both* copies, in every page's ticker, to keep them consistent.
-- **Leadership bios** — `leadership.html`, one `.exec` card per person.
-- **Buzzword generator** — `js/main.js`, the `BUZZ_SUBJECTS` / `BUZZ_MIDDLES`
-  / `BUZZ_OBJECTS` arrays feed the button on the homepage.
-- **Charts** — the share price and procurement charts on
-  `investor-relations.html` are hand-authored inline SVG (no charting
-  library).
+- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
+- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
 
-## Tech stack
+You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
-- Vanilla HTML5 / CSS3 / JS (no framework, no dependencies)
-- Google Fonts: Playfair Display (headings), Inter (body)
-- Color system: navy `#0b1f3a`, gold `#c9a227`, cream `#f5f3ee`
+## Deploy on Vercel
 
-## Deployment
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
-Deployed to GitHub Pages via the workflow at
-[`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) — every push to
-`main` republishes the site automatically. No build step means the workflow
-just uploads the repo root as the Pages artifact.
-
-To enable it on a new repo: **Settings → Pages → Source → GitHub Actions**.
-
-## Legal
-
-Nothing on this site constitutes legal, financial, medical, or relationship
-advice, except when Legal insists otherwise, in which case it is binding on
-everyone but Legal.
+Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
