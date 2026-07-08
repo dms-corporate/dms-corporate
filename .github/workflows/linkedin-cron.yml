@@ -1,0 +1,16 @@
+name: Publish LinkedIn Post
+
+on:
+#   schedule:
+#     - cron: "0 8 * * *"
+  workflow_dispatch:
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger publish endpoint
+        run: |
+          curl -sf -X POST \
+            -H "Authorization: Bearer ${{ secrets.API_BEARER_TOKEN }}" \
+            "${{ secrets.APP_URL }}/api/linkedin/publish"

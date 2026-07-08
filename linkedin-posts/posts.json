@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "topic": "Founding DMS Limited — the entrepreneurial origin story",
+    "title": "I turned a group chat into a company. Here's what I learned.",
+    "body": "Three years ago, five men sat around a villa pool in Denia, Spain, doing what most people do on holiday. We were discussing resource allocation, market positioning, and the optimal procurement of cold beverages.\n\nIt occurred to me then: why weren't we charging for this?\n\nThat question sparked the founding of DMS Limited — Denia Mind Spa Limited — a private company. We formalised what already existed: a high-performing team with a clear mission, a shared values framework, and a WhatsApp group that had never experienced downtime.\n\nThe lesson? The best companies aren't built in boardrooms. They're built in the moments when talented people stop pretending they're on holiday and start doing the work.\n\nDMS is proof that with the right team, the right location, and the right sunscreen factor, anything is possible.\n\nWhat's the origin story behind YOUR company? Drop it in the comments. 👇",
+    "keywords": ["startup founders", "pool meeting", "entrepreneurship", "summer strategy", "founding team"],
+    "scheduledDate": "2026-07-05"
+  },
+  {
+    "id": 2,
+    "topic": "The Denia Annual Strategic Retreat",
+    "title": "Why we hold our annual strategy day in Denia, Spain — and why you should consider it",
+    "body": "Every year, the DMS Limited leadership team descends on Denia, Comunidad Valenciana, for our Annual Strategic Offsite.\n\nIs it the Mediterranean climate? The proximity to world-class tapas? The way the late afternoon light hits the villa terrace and makes everything feel like a slide from a McKinsey deck?\n\nAll of the above.\n\nBut more than that, it's about creating the psychological safety that only comes from being 1,200 miles from your inbox. When you remove the noise, the signal gets louder. Our best decisions — on culture, compensation, and coastal territory — have all emerged from these sessions.\n\nWe've learned that the environment shapes the thinking. You cannot unlock your team's full strategic capacity in a beige conference room with a dying yucca plant.\n\nWhere does YOUR team do its best thinking? I'd love to know. 🌅",
+    "keywords": ["business retreat", "mediterranean coast", "team offsite", "villa pool", "strategy session"],
+    "scheduledDate": "2026-07-14"
+  },
+  {
+    "id": 3,
+    "topic": "The Gate Standard — our proprietary compensation currency",
+    "title": "We built our own compensation currency. The market wasn't ready.",
+    "body": "At DMS Limited, we believe traditional remuneration structures are a relic of a less innovative era.\n\nThat's why we introduced the Gate Standard — a proprietary, asset-backed compensation framework anchored to real, hand-crafted garden gates. Each gate, fabricated by our Chief Engineering & Delivery Officer, Jonathan (CDEO), represents a unit of value that no currency fluctuation can erode.\n\nFour gates have been delivered. A fifth is in active negotiation.\n\nCritics called it unconventional. We called it ahead of its time. As the global economy continues to demonstrate the fragility of fiat currency, the Gate Standard looks less like an inside joke and more like a prescient strategic move.\n\nWe don't expect the market to catch up immediately. Great ideas rarely receive immediate validation.\n\nAre you bold enough to reimagine how you reward your people? 🚪",
+    "keywords": ["wooden gate", "alternative currency", "compensation innovation", "craftsmanship", "financial strategy"],
+    "scheduledDate": "2026-07-21"
+  },
+  {
+    "id": 4,
+    "topic": "Legal Advisory as a competitive advantage — Paul Marsh (CLO)",
+    "title": "The most underrated competitive advantage? Having a CLO who says 'Outrageous!' at exactly the right moment.",
+    "body": "In today's complex regulatory landscape, legal counsel is everything.\n\nAt DMS Limited, our Chief Legal Officer, Paul — known internally as the architect of Marshgate — provides something most legal teams don't: immediate, emotionally resonant responses to every situation.\n\nHis signature output: \"Outrageous.\" Two syllables. Legally meaningful. Utterly unambiguous.\n\nWhat separates Paul from conventional counsel is his understanding that in a private company, the best legal advice is the advice that arrives fastest, is delivered with conviction, and is immediately designated without prejudice. This keeps all options open, all liabilities contained, and all conversations continuing over another round.\n\nNot every CLO can do that. Paul can.\n\nDoes your legal team move as fast as your business? Something to think about. ⚖️",
+    "keywords": ["legal advisor", "boardroom conversation", "corporate counsel", "business law", "executive team"],
+    "scheduledDate": "2026-07-28"
+  },
+  {
+    "id": 5,
+    "topic": "Land & Boundary Surveying — Jody (CSO)",
+    "title": "Our Chief Site Officer hasn't lost a single territory dispute. Here's his secret.",
+    "body": "Resource scarcity is a reality every organisation must confront. At DMS Limited, our most contested resource has historically been premium beach territory — specifically, sun-lounger positioning relative to the waterline and available shade infrastructure.\n\nOur Chief Site & Land Officer, Jody Litchfield, has overseen every territorial acquisition since the company's founding. His record: undefeated. His method: precision measurement, early deployment, and a willingness to address all parties as \"cocker\" regardless of seniority.\n\nHe also serves as our Final Boss of Benidorm — a title earned through operational excellence on our most demanding deployment to date.\n\nWhat we've learned from Jody is that in any competitive environment, the person who arrives first, claims the space, and refuses to acknowledge an appeals process will, more often than not, win.\n\nLeadership isn't complicated. It's just difficult. 🏖️",
+    "keywords": ["beach territory", "sun loungers", "coastal strategy", "resource allocation", "executive leadership"],
+    "scheduledDate": "2026-08-04"
+  },
+  {
+    "id": 6,
+    "topic": "WhatsApp as enterprise communication infrastructure — Adam (CTO)",
+    "title": "We run our entire enterprise on WhatsApp. Here's why it's working.",
+    "body": "When we were designing the communication infrastructure for DMS Limited, we faced a choice every startup faces: build something bespoke, or leverage best-in-class existing tooling.\n\nWe chose WhatsApp.\n\nOur Senior Site Reliability Engineer and Chief Technology Officer, Adam, has maintained our primary group channel at 100% uptime since inception. Not 99.9%. One hundred percent.\n\nFor context: that channel handles quorum calls, strategic deliberation, logistics coordination, and a non-trivial volume of GIFs. It has never failed us.\n\nThe lesson for enterprise architects everywhere: the best infrastructure is the infrastructure your team actually uses. Don't over-engineer. Don't over-provision. Deploy where your people are.\n\nAdam built this website too, by the way. We don't make a big deal of it. But we should. 📲",
+    "keywords": ["mobile communication", "team chat", "enterprise technology", "group messaging", "startup infrastructure"],
+    "scheduledDate": "2026-08-11"
+  },
+  {
+    "id": 7,
+    "topic": "Building the website — shipping in production",
+    "title": "We shipped a production website with zero staging environment. Here are our learnings.",
+    "body": "When Adam, our CTO, proposed building the DMS Limited corporate website, leadership asked one question: when can we go live?\n\nNot: what's the architecture? Not: have we UAT'd this? Not: do we have a rollback plan?\n\nWhen.\n\nThe site shipped. It is live. It works. Our bounce rate is confidential but our pride is not.\n\nWhat this experience reinforced for our engineering team is something too many organisations forget as they scale: perfection is the enemy of deployed. The best code is code that is in production, being used, generating value — even if that value is primarily symbolic and anecdotally essential.\n\nWe uptime for the duration of our annual offsite. We have never needed more than that.\n\nShip the thing. Iterate later. The market will tell you what to fix. 💻",
+    "keywords": ["web development", "shipping product", "developer laptop", "code deployment", "startup engineering"],
+    "scheduledDate": "2026-08-18"
+  },
+  {
+    "id": 8,
+    "topic": "Brand identity and colour palette decisions — Daniel (CDO)",
+    "title": "Colour is a decision. Every decision is a statement. I am the statement.",
+    "body": "When I joined DMS Limited as Chief Design Officer, the company had no visual identity. No colour palette. No typographic system. No sense of who we were, aesthetically.\n\nI changed that.\n\nThe DMS palette — Navy, Gold, Cream, Deep Navy — was not chosen arbitrarily. Each colour was selected through a rigorous process of instinct, aesthetic authority, and the quiet confidence that comes from being the only person in the room with an opinion on kerning.\n\nAll decisions are final. Occasionally one is revisited the following morning. But the palette? The palette has never wavered.\n\nBrand is not decoration. Brand is positioning. And at DMS, our positioning is: sophisticated, warm, authoritative, and impossible to argue with after the second bottle.\n\nDo you know what your colours are saying about you? 🎨",
+    "keywords": ["brand design", "color palette", "corporate identity", "design thinking", "visual strategy"],
+    "scheduledDate": "2026-08-25"
+  },
+  {
+    "id": 9,
+    "topic": "The Eric Draven Annual Keynote tradition — Daniel (CDO)",
+    "title": "I've delivered the same keynote for three years. Attendance has never dropped.",
+    "body": "Every September, I take the floor.\n\nThe topic: The Eric Draven Story. The format: keynote. The audience: the full DMS Limited board. The response: what I would characterise as engaged attention.\n\nSome people question the wisdom of an annual recurring keynote on a single subject. To those people I say: have you considered that perhaps the subject warrants it?\n\nThe Eric Draven story is not just a story. It is a framework. It is a lens. It is a proprietary intellectual asset that DMS Limited has chosen not to license externally — not because it lacks commercial application, but because we are protective of our IP.\n\nGreat communicators don't change their message every year. Great communicators deepen it.\n\nWhat's YOUR recurring keynote? What idea do you return to annually because it still isn't fully understood? 🎤",
+    "keywords": ["keynote speaker", "conference presentation", "thought leadership", "corporate event", "annual meeting"],
+    "scheduledDate": "2026-09-01"
+  },
+  {
+    "id": 10,
+    "topic": "The rotating CEO model",
+    "title": "We rotate the CEO role based on who buys the last round. Here's why it's brilliant.",
+    "body": "Leadership succession is one of the most contested topics in corporate governance.\n\nAt DMS Limited, we solved it.\n\nOur CEO rotates to whoever most recently purchased a round of drinks. It is a meritocracy. It is transparent. It is, frankly, more accountable than most board succession processes I have observed in the wider market.\n\nWhat this model does is ensure that leadership is continuously earned, not inherited. No one sits in the chair by tenure or political manoeuvring. You sit in the chair because you stood up, walked to the bar, and demonstrated the single most important leadership quality there is: commitment to the team.\n\nSome will call this unconventional. We call it next-generation governance.\n\nWould you take a round-based CEO rotation to your board? We'd be curious to know why not. 🍺",
+    "keywords": ["leadership", "CEO", "corporate governance", "team drinks", "executive rotation"],
+    "scheduledDate": "2026-09-08"
+  },
+  {
+    "id": 11,
+    "topic": "100% team attendance rate — what it means for culture",
+    "title": "Our team has a 100% attendance rate. This is what that looks like in practice.",
+    "body": "Retention is the metric every talent leader obsesses over. At DMS Limited, we measure something more meaningful: attendance.\n\nAt every annual offsite, every founding partner has shown up. No exceptions. No conflicts. No apologies from someone dialling in from a hotel lobby.\n\n100%.\n\nWhat does this tell us? It tells us our team is aligned. It tells us our culture is working. It tells us that when the destination is a villa in Denia with access to a pool, a quality selection of local Grey Goose, and the kind of conversation that only happens among people who genuinely like each other — nobody is managing a conflicting diary commitment.\n\nWe don't take this for granted. We've designed for it. And the results speak for themselves.\n\nDoes YOUR team show up? Really? 👥",
+    "keywords": ["team culture", "employee retention", "team meeting", "group photo", "office attendance"],
+    "scheduledDate": "2026-09-15"
+  },
+  {
+    "id": 12,
+    "topic": "The 4-Phase Delivery Framework",
+    "title": "Every project we've ever shipped has followed these four phases. I'm sharing them now.",
+    "body": "After years of operational iteration, DMS Limited's delivery methodology has crystallised into four phases. We call it the DMS Framework. We are considering trademarking it.\n\nPhase 1: Convene. The group chat reaches quorum. Not everyone responds immediately. But they respond.\n\nPhase 2: Deliberate. Legal is consulted. Legal is ignored. The right decision is made.\n\nPhase 3: Deploy. Flights are booked by the least-equipped organiser. This builds resilience.\n\nPhase 4: Debrief. The post-mortem occurs under duress on the flight home. Key learnings are recorded. Most are forgotten by baggage claim.\n\nWhat I love about this framework is its honesty. It doesn't pretend the process is clean. It describes what actually happens — and it names each phase so that when you're in one, you know where you are.\n\nWhat framework does your team actually use — not just claim to use? 🔄",
+    "keywords": ["project management", "agile framework", "delivery methodology", "planning board", "business process"],
+    "scheduledDate": "2026-09-22"
+  },
+  {
+    "id": 13,
+    "topic": "The Buzzword Engine™ as a thought leadership tool",
+    "title": "We built a tool that generates strategic language on demand. The results were humbling.",
+    "body": "Thought leadership requires language. Not just any language — the precise, dense, confidence-inspiring language that signals to stakeholders that you have thought longer and harder about this than they have.\n\nAt DMS Limited, we built the Buzzword Engine™.\n\nIt generates, on demand, the corporate lexicon your next pitch deck, board presentation, or LinkedIn post requires. Blockchain-agnostic. Hyper-local. Synergy-optimised. The Engine surfaces these phrases so you don't have to derive them from first principles every time.\n\nWe considered monetising it. We are still considering it.\n\nWhat the Buzzword Engine taught us is that the gap between sounding strategic and being strategic is narrower than most people admit. Language shapes perception. Perception shapes reality. Reality is what closes the deal.\n\nAre you leaving strategic language on the table? 💬",
+    "keywords": ["content strategy", "buzzwords", "corporate language", "marketing copy", "business communication"],
+    "scheduledDate": "2026-09-29"
+  },
+  {
+    "id": 14,
+    "topic": "Zero revenue — reframing financial metrics",
+    "title": "Zero revenue. Zero regrets. Here's how we reframed our financial model.",
+    "body": "Early-stage companies are often judged on revenue. At DMS Limited, we have chosen a different lens.\n\nOur revenue is currently, and has always been, zero. We are at peace with this.\n\nWhat we've realised — and what I encourage every founder to internalise — is that revenue is a lagging indicator. It tells you what happened, not what's possible. The metrics that matter at our stage are the ones that precede revenue: team cohesion, strategic alignment, annual offsite completion rate.\n\nIn all three, we are performing.\n\nThe financial community will catch up. They always do. Until then, we remain focused on building the foundations of something that, in a meaningful sense, is already extraordinary.\n\nDon't let a revenue number define your company's story before that story has fully been told. 📊",
+    "keywords": ["startup metrics", "zero revenue", "early stage business", "financial dashboard", "founder mindset"],
+    "scheduledDate": "2026-10-06"
+  },
+  {
+    "id": 15,
+    "topic": "∞ Synergy Generated — measuring what matters",
+    "title": "We generated infinite synergy last quarter. Here's what that looks like operationally.",
+    "body": "Every quarter, our leadership team reviews the DMS Limited performance dashboard.\n\nThe metric that consistently stands out: Synergy Generated. Current value: ∞.\n\nNow, I know what you're thinking. \"Infinite synergy is not a KPI.\" I would push back on that. Synergy, by its very definition, is the value created when talented people operate in concert. At DMS, we have five founding partners who have been operating in concert for years, across multiple jurisdictions, under varying weather conditions, and with consistently excellent results.\n\nTo put a number on that would be to diminish it.\n\nWhat we've found is that organisations obsessed with quantifying synergy tend to generate less of it. The best teams don't measure chemistry — they cultivate it.\n\nIs your synergy measurable? If so, have you considered that might be the problem? ✨",
+    "keywords": ["team synergy", "business performance", "collaboration", "executive team", "corporate metrics"],
+    "scheduledDate": "2026-10-13"
+  },
+  {
+    "id": 16,
+    "topic": "The Gate Standard reserve — asset-backed compensation",
+    "title": "Four gates delivered. One in negotiation. This is what asset-backed compensation looks like.",
+    "body": "The conversation around alternative compensation models has never been more urgent.\n\nAt DMS Limited, we've been ahead of this curve since 2022 with the Gate Standard — a compensation reserve backed entirely by hand-crafted garden gates, each fabricated and delivered by our Chief Engineering & Delivery Officer, Jonathan (CDEO).\n\nCurrent reserves: four settled, one in active negotiation, one projected for 2026.\n\nWhat differentiates the Gate Standard from other alternative currencies is its tangibility. These are physical assets. They open and close. They have a minimum 50-year warranty. They are immune to interest rate fluctuations and cannot be short-sold.\n\nWe are not financial advisors. But if we were, we would suggest diversifying.\n\nHave you considered what YOUR compensation currency could be? 🚪",
+    "keywords": ["garden gate", "alternative investment", "compensation strategy", "asset backed", "craftsmanship"],
+    "scheduledDate": "2026-10-20"
+  },
+  {
+    "id": 17,
+    "topic": "Risk management disclosures — radical transparency",
+    "title": "We published our risk disclosures. People were not ready for this level of honesty.",
+    "body": "Most companies bury their risks in footnotes. At DMS Limited, we lead with them.\n\nOur risk register includes: concentration risk (five people who need to remain friends), key person risk (group chat silent for 72+ hours = operational failure), and supply risk (critical shortfall in a key procurement category — Q4 down 78% from forecast).\n\nWe published all of this.\n\nThe response from our stakeholders was one of respect. Because when you name your risks plainly, without euphemism or mitigation theatre, you signal something rare: that you understand your business, and you trust your audience to handle the truth.\n\nRadical transparency isn't comfortable. It is, however, differentiating.\n\nWhat risk is your organisation naming publicly that others in your sector aren't? 🔍",
+    "keywords": ["risk management", "transparency", "corporate disclosure", "business risk", "executive accountability"],
+    "scheduledDate": "2026-10-27"
+  },
+  {
+    "id": 18,
+    "topic": "Dick Magnet procurement — supply chain resilience",
+    "title": "Our Q4 supply chain faced a 78% shortfall. Here's how we're responding.",
+    "body": "No organisation is immune to supply chain disruption.\n\nAt DMS Limited, Q4 presented our most significant procurement challenge to date: a 78% shortfall in a key unit category against forecast. Q1 through Q3 had delivered strongly — 6, 9, and 7 units respectively. Q4 came in at 2.\n\nWe are not going to pretend this wasn't felt across the business.\n\nWhat we can say is that our response was measured, cross-functional, and grounded in the same operational discipline that has seen DMS through every previous challenge. We convened. We deliberated. Legal was consulted. Legal was ignored. A path forward emerged.\n\nThe lesson for supply chain leaders everywhere: your riskiest dependency is always the one you haven't fully scenario-planned.\n\nHow resilient is YOUR procurement function? 📦",
+    "keywords": ["supply chain", "procurement", "logistics", "inventory management", "business resilience"],
+    "scheduledDate": "2026-11-03"
+  },
+  {
+    "id": 19,
+    "topic": "The press release strategy — controlling the narrative",
+    "title": "We've issued five press releases. None were strictly necessary. All were right.",
+    "body": "The press release is a dying art form. At DMS Limited, we are reviving it.\n\nOver the life of the company, we have issued five formal press releases. Subjects have included: confirmation that DMS is not yet a real company, the official launch of our website, the formalisation of our Mind Spa brand, and the annual certification that our offsite was successfully completed.\n\nWere these strictly necessary? No. Were they the right thing to do? Without question.\n\nWhat the press release does — when executed with discipline — is force you to articulate. To be precise. To commit, in writing, to a position. That act of commitment is strategic, regardless of whether any journalist ever reads it.\n\nWe control our narrative because we wrote it down.\n\nDoes your company tell its own story, or does it let others tell it? 📰",
+    "keywords": ["press release", "media strategy", "corporate communications", "public relations", "content writing"],
+    "scheduledDate": "2026-11-10"
+  },
+  {
+    "id": 20,
+    "topic": "Careers at DMS — why we're not hiring",
+    "title": "We are not hiring. This is intentional. Here's the thinking.",
+    "body": "Every week I see companies posting open roles with the energy of desperation — scaling headcount to solve problems that better process would address.\n\nAt DMS Limited, we are not hiring.\n\nThis is a deliberate, board-approved position. Our founding team of five is performing at capacity. We have identified no role that our current structure cannot accommodate, no function that requires external talent, and no vacancy that has emerged organically from our operations.\n\nWhat this means is that if you are an exceptional candidate in search of a new opportunity, DMS is probably not where you should look. We say this not to discourage, but to be honest — because talent deserves honesty more than it deserves an open application form and a month of silence.\n\nThe right team size is the team that does the work. We know ours.\n\nWhat's the most important hire you've NOT made? 🚫",
+    "keywords": ["hiring", "talent acquisition", "small team", "recruitment", "company culture"],
+    "scheduledDate": "2026-11-17"
+  },
+  {
+    "id": 21,
+    "topic": "Sun-lounger territory strategy — resource allocation",
+    "title": "I've watched how teams claim space. Here's what it tells you about their strategy.",
+    "body": "Walk onto any busy beach and you will witness, in miniature, every organisational behaviour pattern you've ever seen in a boardroom.\n\nAt DMS Limited, our Annual Territorial Acquisition Programme — led by Chief Site & Land Officer Jody — has taught us more about competitive strategy than any MBA curriculum.\n\nTiming is everything. The team that deploys early, claims the prime position, and establishes clear perimeter markers before competitors arrive will hold that position for the day. No amount of superior lounger quality makes up for a late arrival.\n\nJody has never once conceded a position. There is no appeals process. We consider this a competitive advantage.\n\nStrategy is about making choices before your competitors make them. The rest is execution. 🏖️",
+    "keywords": ["beach strategy", "sun loungers", "competitive advantage", "resource allocation", "business strategy"],
+    "scheduledDate": "2026-11-24"
+  },
+  {
+    "id": 22,
+    "topic": "The Mind Spa retreat — corporate wellness done right",
+    "title": "We invented corporate wellness before corporate wellness was an industry. Here's what we know.",
+    "body": "The wellness industry has had a complicated decade. Meditation apps. Cold plunges. Breathwork facilitated by someone called Jasper.\n\nAt DMS Limited, we've been delivering our Mental Spa Retreat — Denia Division — since the company's informal inception.\n\nThe formula is clinically unproven, anecdotally essential, and more effective than anything we've seen in the formal wellness market: sustained male friendship, Mediterranean sun, quality local beer, and the particular kind of conversation that only happens when all parties have agreed, implicitly, to leave work at the villa gate.\n\nAttendance is mandatory. That's not a policy — it's a sign of love.\n\nThe most important wellness initiative you can offer your people is time, in a good place, with people they actually like.\n\nWhat does wellness mean in your organisation? 🧘",
+    "keywords": ["wellness retreat", "corporate wellness", "mediterranean lifestyle", "team bonding", "mental health"],
+    "scheduledDate": "2026-12-01"
+  },
+  {
+    "id": 23,
+    "topic": "NYSE: N/A — going public eventually",
+    "title": "We are not yet listed. This is a temporary situation.",
+    "body": "Every great company has a moment before it is publicly traded. Apple had it. Google had it. Amazon had it.\n\nDMS Limited is in that moment.\n\nOur current listing status: NYSE: N/A. Our stock ticker — DMS ▲ 420.69 (+6.9%) — is updated manually, which we feel gives it a personal quality that algorithmic trading has long since erased from the modern market.\n\nWe are not in a rush to change this. The best IPOs are the ones that happen when the company is ready, not when the bankers are.\n\nWhat we can say to prospective investors is: the fundamentals are strong, the team is aligned, and the villa has been booked. If you're looking for a company that doesn't exist on paper but absolutely exists in spirit — you've found it.\n\nWe'll be in touch when the timing is right. 📈",
+    "keywords": ["stock market", "IPO", "startup investment", "financial growth", "bull market"],
+    "scheduledDate": "2026-12-08"
+  },
+  {
+    "id": 24,
+    "topic": "Flight home debrief — post-mortem culture",
+    "title": "We do our post-mortem on the flight home. Here's why that's not as chaotic as it sounds.",
+    "body": "Post-mortems are typically scheduled. A calendar invite goes out. A facilitator is assigned. A Miro board appears.\n\nAt DMS Limited, our debrief happens on the flight home. Under duress. In economy. With varying levels of sleep deprivation.\n\nAnd yet — somehow — our most honest, most useful, most actionable retrospective outputs emerge from this exact context.\n\nWhy? Because there's no time to be political. The gate is closing. Someone needs to get to the front of the queue. The real feedback surfaces because the conditions don't allow for the careful management of anyone's ego.\n\nWe have learned more about ourselves as an organisation in the forty minutes between takeoff and the drinks trolley than in any structured workshop we have ever attended.\n\nRemove the comfort. Get the truth. 🛫",
+    "keywords": ["airplane window", "business travel", "retrospective", "team debrief", "post mortem"],
+    "scheduledDate": "2026-12-15"
+  },
+  {
+    "id": 25,
+    "topic": "The Benidorm Offsite — our most successful deployment",
+    "title": "Our most successful deployment was Benidorm. We've been chasing that performance ever since.",
+    "body": "Every company has a benchmark. A moment against which all subsequent performance is measured.\n\nFor DMS Limited, that moment is Benidorm.\n\nUnder the stewardship of our Chief Site & Land Officer, Jody — who holds the permanent title of Final Boss of Benidorm — the operation achieved outcomes that have not since been replicated. Territorial acquisition: optimal. Cultural outputs: exceptional. Operational debrief quality: above baseline.\n\nIt would be convenient to dismiss Benidorm as luck. We have chosen not to do that.\n\nInstead, we study it. We ask: what were the conditions? What decisions were made? What did Jody know, and when did he know it? And how do we create the environment for that level of performance to recur?\n\nReplicating your best isn't repetition. It's strategy. 🏆",
+    "keywords": ["celebration", "team achievement", "success milestone", "trophy moment", "peak performance"],
+    "scheduledDate": "2026-12-22"
+  },
+  {
+    "id": 26,
+    "topic": "Banter as company culture — qualitative KPIs",
+    "title": "Banter is a lagging indicator of trust. I've believed this for years.",
+    "body": "Culture is described in many ways. Values statements. Engagement surveys. Glassdoor ratings that nobody fully trusts.\n\nAt DMS Limited, we have a simpler diagnostic: banter.\n\nNot performative banter. Not the team-building-exercise kind of banter where a facilitator asks you to share a fun fact. Real banter — the kind that requires a shared history, mutual respect, and the confidence that the other person can take it.\n\nOur culture is limited, by constitution, by banter. It is in the company name. It is the standard against which all decisions are implicitly measured.\n\nThe teams that laugh together stay together. Don't optimise this out of existence in the pursuit of professionalism.\n\nWhere does banter rank in your cultural value hierarchy? 😄",
+    "keywords": ["team laughing", "office culture", "colleagues", "happy team", "workplace humor"],
+    "scheduledDate": "2026-12-29"
+  },
+  {
+    "id": 27,
+    "topic": "Legal privilege — why all advice is non-binding",
+    "title": "All our legal advice is non-binding and delivered over drinks. Here's why that's a feature, not a bug.",
+    "body": "The conventional view of legal counsel is that it should be formal, documented, and occasionally billable.\n\nAt DMS Limited, we've taken a different position.\n\nAll advice from our Chief Legal Officer is delivered verbally, designated without prejudice at point of delivery, and typically accompanied by something cold and local. This structure means that nothing said can be held against anyone later, all options remain permanently open, and the conversation continues rather than stops.\n\nWhat we've found is that the best legal outcomes at DMS have come from this framing, not despite it. When advice is non-binding, people tell you what they actually think. When people tell you what they actually think, you can make better decisions.\n\nPrivilege your conversations. Literally. ⚖️",
+    "keywords": ["legal meeting", "business advice", "corporate law", "confidential discussion", "professional consultation"],
+    "scheduledDate": "2027-01-05"
+  },
+  {
+    "id": 28,
+    "topic": "The Group Chat Quorum — async-first decision making",
+    "title": "Our board reaches quorum via group chat. Here's what that's taught us about async leadership.",
+    "body": "The future of work is asynchronous. Most companies say this. Few live it.\n\nAt DMS Limited, we've been operating async-first from day one. Every major strategic decision — offsite location, resource allocation, legal positioning — is initiated in the group chat and moves forward only when quorum is reached.\n\nNot everyone responds immediately. Some respond with a voice note. Some respond with a GIF. All responses are valid. The quorum is reached.\n\nWhat we've learned is that async decision-making rewards clarity of proposal. If your message is ambiguous, the chat goes quiet. If it is clear, aligned, and lightly humorous, responses arrive within minutes regardless of timezone or personal schedule.\n\nWrite better proposals. Get faster quorum. It's that simple.\n\nHow does your organisation reach alignment without a meeting? 📱",
+    "keywords": ["group chat", "async communication", "team messaging", "mobile collaboration", "remote team"],
+    "scheduledDate": "2027-01-12"
+  },
+  {
+    "id": 29,
+    "topic": "Annual dividend policy — 100% reinvestment in banter",
+    "title": "We reinvest 100% of our profits in banter. Here's the rationale.",
+    "body": "Dividend policy is a reflection of values.\n\nAt DMS Limited, our policy is simple: 100% of profits are reinvested. Not in R&D. Not in headcount. In banter, memories, and what our CFO characterises as modest liver decline.\n\nCritics of this policy will note that our profit figure is zero, making the reinvestment rate somewhat academic. We disagree. The intention behind the policy is what matters. We have chosen, explicitly and collectively, to reinvest every unit of value this company generates back into the experiences that generated it.\n\nThat is a strategy. A long-term one. A human one.\n\nThe companies that endure aren't the ones that paid the biggest dividend. They're the ones that kept their people together.\n\nWhat does your company reinvest in that doesn't appear on a balance sheet? 💰",
+    "keywords": ["financial strategy", "investment", "business growth", "balance sheet", "profit reinvestment"],
+    "scheduledDate": "2027-01-19"
+  },
+  {
+    "id": 30,
+    "topic": "Five founding partners — why small teams win",
+    "title": "Five people. Zero outside investment. Infinite potential. Why small teams win.",
+    "body": "The startup world is obsessed with scale. Series A. Series B. The hockey stick. The headcount milestone.\n\nAt DMS Limited, we have five people. We have always had five people. We will have five people.\n\nAnd we are, by every metric that matters to us, winning.\n\nWhat five people can do — when they trust each other completely, when they've been tested across multiple years and multiple jurisdictions, when they know exactly how each other thinks and which one to call when things get complicated — is extraordinary.\n\nWe don't need Series A. We need sun, a good villa, and the recurring reminder that the best version of any organisation is one where everyone in it genuinely wants to be there.\n\nBuild small. Build deep. Build something worth showing up for.\n\nWho are your five? 🤝",
+    "keywords": ["small team", "founding partners", "startup team", "five people", "business partnership"],
+    "scheduledDate": "2027-01-26"
+  }
+]
