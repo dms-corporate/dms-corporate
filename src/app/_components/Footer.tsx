@@ -79,6 +79,14 @@ export default function Footer() {
 
       <div className="border-t border-white/[0.07]">
         <div className="max-w-7xl mx-auto px-6 py-6">
+          <div className="mb-4">
+            <Link
+              href="/privacy"
+              className="text-xs text-white/40 hover:text-white transition-colors"
+            >
+              Privacy Policy
+            </Link>
+          </div>
           <p className="text-xs text-white/25 leading-relaxed">
             DMS Limited is not a registered company in any jurisdiction, yet.
             Nothing on this site constitutes legal, financial, medical, or
