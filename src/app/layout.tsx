@@ -22,11 +22,11 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   title: {
-    template: "%s — DMS Limited",
-    default: "DMS Limited — Global Leaders in Strategic Wellness",
+    template: "%s — DMS Corporate",
+    default: "DMS Corporate — Global Leaders in Strategic Wellness",
   },
   description:
-    "DMS Limited is a diversified holding group operating across Legal, Land Survey, Engineering, Design and Mental Wellness (Denia Division).",
+    "DMS Corporate is a diversified holding group operating across Legal, Land Survey, Engineering, Design and Mental Wellness (Denia Division).",
 };
 
 export default function RootLayout({
