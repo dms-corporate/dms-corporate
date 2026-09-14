@@ -4,7 +4,7 @@ import BuzzwordEngine from "./_components/BuzzwordEngine";
 import AnimatedSection from "./_components/AnimatedSection";
 
 export const metadata: Metadata = {
-  title: "DMS Limited — Global Leaders in Strategic Wellness",
+  title: "DMS Corporate — Global Leaders in Strategic Wellness",
 };
 
 const SERVICE_CARDS = [
@@ -97,7 +97,7 @@ export default function HomePage() {
 
           <AnimatedSection delay={2}>
             <p className="text-lg text-white/55 mb-12 max-w-2xl leading-relaxed">
-              DMS Limited is a diversified professional services group delivering
+              DMS Corporate is a diversified professional services group delivering
               integrated Legal, Land Survey, Engineering, Design and Mental Spa
               solutions to a portfolio of one (1) client: ourselves.
             </p>
@@ -148,7 +148,7 @@ export default function HomePage() {
             </AnimatedSection>
             <AnimatedSection delay={2}>
               <p className="text-white/40 leading-relaxed text-lg">
-                DMS Limited (short for <em>Denia Mind Spa</em>) exists to
+                DMS Corporate (short for <em>Denia Mind Spa</em>) exists to
                 formalise what five men already do informally: leave the country,
                 drink responsibly-adjacent amounts of beer, and call it
                 self-care. We have since incorporated the vibe.
